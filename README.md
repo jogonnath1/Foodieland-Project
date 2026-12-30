@@ -10,8 +10,7 @@ A responsive, multi-page **Foodieland** recipe website built with **HTML5**, **C
 | :--- | :--- |
 | **Live Website (GitHub Pages)** | https://jogonnath1.github.io/Foodieland-Project/ |
 | **GitHub Repository** | https://github.com/jogonnath1/Foodieland-Project |
-| **Live Personal Portfolio** | https://jogonnath1.github.io/personal-portfolio-website/projects.html |
-| **Portfolio GitHub Repository** | https://github.com/jogonnath1/personal-portfolio-website |
+| **Live Personal Portfolio** | https://jogonnath1.github.io/personal-portfolio-website/ |
 | **Assigned Figma Design File** | https://drive.google.com/file/d/1frJRY_z0WkrR1PSztnRLfCbSOJ24Dp7Z/view?usp=drive_link |
 | **Submission PDF (Clickable Links)** | [Foodieland_EVEN_Submission_Jogonnath_Das_Talukder.pdf](Foodieland_EVEN_Submission_Jogonnath_Das_Talukder.pdf) |
 
