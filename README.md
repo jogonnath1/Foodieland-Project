@@ -8,8 +8,8 @@ A responsive, multi-page **Foodieland** recipe website built with **HTML5**, **C
 
 | Resource | Link |
 | :--- | :--- |
-| **Live Website (GitHub Pages)** | https://jogonnath1.github.io/foodieland-even-website/ |
-| **GitHub Repository** | https://github.com/jogonnath1/foodieland-even-website |
+| **Live Website (GitHub Pages)** | https://jogonnath1.github.io/foodieland-responsive-recipe-website/ |
+| **GitHub Repository** | https://github.com/jogonnath1/foodieland-responsive-recipe-website |
 | **Live Personal Portfolio** | https://jogonnath1.github.io/personal-portfolio-website/projects.html |
 | **Portfolio GitHub Repository** | https://github.com/jogonnath1/personal-portfolio-website |
 | **Assigned Figma Design File** | https://drive.google.com/file/d/1frJRY_z0WkrR1PSztnRLfCbSOJ24Dp7Z/view?usp=drive_link |
