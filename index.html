@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23000'/%3E%3Ctext x='24' y='46' font-family='Georgia,serif' font-size='40' font-style='italic' fill='%23fff'%3EF%3C/text%3E%3Ccircle cx='49' cy='43' r='5' fill='%23ff7426'/%3E%3C/svg%3E">
+  <title>Foodieland. — Simple &amp; Tasty Recipes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Lobster&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="fl-header fl-header--home">
+    <nav class="navbar navbar-expand-lg fl-navbar" aria-label="Primary Navigation">
+      <div class="fl-container w-100 d-flex flex-wrap align-items-center justify-content-between">
+        <a class="fl-brand" href="index.html">Foodieland<span class="fl-dot">.</span></a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav mx-auto fl-nav-links mb-0">
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="recipe-details.html">Recipes</a></li>
+            <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About us</a></li>
+          </ul>
+          <div class="fl-social mt-3 mt-lg-0">
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+              <svg width="10" height="20" viewBox="0 0 10 20" fill="currentColor" aria-hidden="true"><path d="M6.5 20v-9h3l.5-3.5H6.5V5.3c0-1 .3-1.7 1.8-1.7h1.9V.4C9.9.3 8.8.2 7.5.2 4.8.2 3 1.8 3 4.9v2.6H0V11h3v9h3.5z"/></svg>
+            </a>
+            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+              <svg width="22" height="18" viewBox="0 0 22 18" fill="currentColor" aria-hidden="true"><path d="M22 2.1a9.2 9.2 0 0 1-2.6.7A4.5 4.5 0 0 0 21.4.3a9 9 0 0 1-2.9 1.1A4.5 4.5 0 0 0 10.8 5.5 12.8 12.8 0 0 1 1.5.8a4.5 4.5 0 0 0 1.4 6A4.4 4.4 0 0 1 .9 6.2v.1a4.5 4.5 0 0 0 3.6 4.4 4.5 4.5 0 0 1-2 .1 4.5 4.5 0 0 0 4.2 3.1A9 9 0 0 1 0 15.8 12.8 12.8 0 0 0 6.9 18c8.3 0 12.8-6.9 12.8-12.8v-.6A9.1 9.1 0 0 0 22 2.1z"/></svg>
+            </a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1.5" y="1.5" width="19" height="19" rx="5.5"/><circle cx="11" cy="11" r="4.2"/><circle cx="16.4" cy="5.6" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Featured Recipe -->
+    <section class="fl-hero-wrap" aria-label="Featured Recipe">
+      <div class="fl-hero-peek fl-hero-peek--left" aria-hidden="true"></div>
+      <div class="fl-hero-peek fl-hero-peek--right" aria-hidden="true"></div>
+
+      <div class="fl-container">
+        <div class="fl-hero-card">
+          <div class="row g-0 align-items-stretch">
+            <div class="col-lg-6 fl-hero-col-text order-2 order-lg-1">
+              <div class="fl-hero-content">
+                <div>
+                  <span class="fl-hot-badge mb-4">
+                    <img src="assets/images/icon-hot-recipes.png" alt="">
+                    Hot Recipes
+                  </span>
+                  <h1 class="fl-heading-xl mt-2 mb-4">Spicy delicious<br>chicken wings</h1>
+                  <p class="fl-lead mb-4" style="max-width: 520px;">
+                    Crispy oven-baked wings glazed in a sticky, smoky chili-garlic sauce and served with fresh herbs and tangy dipping salsa.
+                  </p>
+                  <div class="d-flex flex-wrap gap-3 mt-4">
+                    <span class="fl-meta-pill">
+                      <svg class="fl-meta-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 1h6v2H9V1zm3 4a9 9 0 1 0 9 9 9 9 0 0 0-9-9zm1 10h-2V8h2v7z"/></svg>
+                      30 Minutes
+                    </span>
+                    <span class="fl-meta-pill">
+                      <svg class="fl-meta-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 2v9a3 3 0 0 0 2 2.83V22h2v-8.17A3 3 0 0 0 13 11V2h-2v6H9V2H7zm9 0c-2 0-3 2.5-3 6v5h3v9h2V2h-2z"/></svg>
+                      Chicken
+                    </span>
+                  </div>
+                </div>
+
+                <div class="d-flex flex-wrap align-items-center justify-content-between gap-4 mt-5 pt-lg-4">
+                  <div class="d-flex align-items-center gap-3">
+                    <img class="fl-author-avatar" src="assets/images/avatar-john-smith.jpg" alt="John Smith">
+                    <div>
+                      <div class="fw-bold" style="font-size: 16px; letter-spacing: -0.02em; line-height: 1.25;">John Smith</div>
+                      <div style="font-size: 14px; font-weight: 500; color: var(--fl-ink-muted); letter-spacing: -0.02em;">15 March 2022</div>
+                    </div>
+                  </div>
+                  <a class="fl-btn-dark" href="recipe-details.html">
+                    View Recipes
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6 fl-hero-col-media order-1 order-lg-2 fl-hero-media">
+              <img src="assets/images/hero-chicken-wings.jpg" alt="Spicy delicious chicken wings plated with dipping sauce">
+            </div>
+          </div>
+
+          <!-- Floating Handpicked Recipes Seal -->
+          <div class="fl-hero-badge-seal" aria-hidden="true">
+            <svg class="fl-seal-ring" viewBox="0 0 150 150">
+              <circle cx="75" cy="75" r="74" fill="#000000"/>
+              <defs>
+                <path id="handpickedPath" d="M 75,75 m 0,-54 a 54,54 0 1,1 0,108 a 54,54 0 1,1 0,-108"/>
+              </defs>
+              <text fill="#ffffff" font-size="9.5" font-weight="700" letter-spacing="1.6" font-family="Inter, sans-serif">
+                <textPath href="#handpickedPath" startOffset="0%">HANDPICKED RECIPES &#x2022; HANDPICKED RECIPES &#x2022;</textPath>
+              </text>
+            </svg>
+            <div class="fl-seal-center">
+              <img src="assets/images/icon-thumbs-up.png" alt="">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="fl-container fl-section-gap" aria-labelledby="categoriesHeading">
+      <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-5">
+        <h2 id="categoriesHeading" class="fl-heading-lg mb-0">Categories</h2>
+        <button id="viewAllCategoriesBtn" class="fl-btn-sky" type="button">View All Categories</button>
+      </div>
+
+      <div class="row row-cols-2 row-cols-sm-3 row-cols-lg-6 g-4">
+        <div class="col">
+          <button type="button" class="fl-category-card fl-category-card--breakfast" data-filter-category="breakfast" aria-pressed="false">
+            <div class="fl-cat-icon-wrap">
+              <img class="fl-cat-glow" src="assets/images/cat-breakfast.png" alt="" aria-hidden="true">
+              <img class="fl-cat-img" src="assets/images/cat-breakfast.png" alt="Breakfast icon">
+            </div>
+            <div class="fl-cat-box">
+              <span class="fl-cat-label">Breakfast</span>
+            </div>
+          </button>
+        </div>
+
+        <div class="col">
+          <button type="button" class="fl-category-card fl-category-card--vegan" data-filter-category="vegan" aria-pressed="false">
+            <div class="fl-cat-icon-wrap">
+              <img class="fl-cat-glow" src="assets/images/cat-vegan.png" alt="" aria-hidden="true">
+              <img class="fl-cat-img" src="assets/images/cat-vegan.png" alt="Vegan icon">
+            </div>
+            <div class="fl-cat-box">
+              <span class="fl-cat-label">Vegan</span>
+            </div>
+          </button>
+        </div>
+
+        <div class="col">
+          <button type="button" class="fl-category-card fl-category-card--meat" data-filter-category="meat" aria-pressed="false">
+            <div class="fl-cat-icon-wrap">
+              <img class="fl-cat-glow" src="assets/images/cat-meat.png" alt="" aria-hidden="true">
+              <img class="fl-cat-img" src="assets/images/cat-meat.png" alt="Meat icon">
+            </div>
+            <div class="fl-cat-box">
+              <span class="fl-cat-label">Meat</span>
+            </div>
+          </button>
+        </div>
+
+        <div class="col">
+          <button type="button" class="fl-category-card fl-category-card--dessert" data-filter-category="dessert" aria-pressed="false">
+            <div class="fl-cat-icon-wrap">
+              <img class="fl-cat-glow" src="assets/images/cat-dessert.png" alt="" aria-hidden="true">
+              <img class="fl-cat-img" src="assets/images/cat-dessert.png" alt="Dessert icon">
+            </div>
+            <div class="fl-cat-box">
+              <span class="fl-cat-label">Dessert</span>
+            </div>
+          </button>
+        </div>
+
+        <div class="col">
+          <button type="button" class="fl-category-card fl-category-card--lunch" data-filter-category="lunch" aria-pressed="false">
+            <div class="fl-cat-icon-wrap">
+              <img class="fl-cat-glow" src="assets/images/cat-lunch.png" alt="" aria-hidden="true">
+              <img class="fl-cat-img" src="assets/images/cat-lunch.png" alt="Lunch icon">
+            </div>
+            <div class="fl-cat-box">
+              <span class="fl-cat-label">Lunch</span>
+            </div>
+          </button>
+        </div>
+
+        <div class="col">
+          <button type="button" class="fl-category-card fl-category-card--chocolate" data-filter-category="chocolate" aria-pressed="false">
+            <div class="fl-cat-icon-wrap">
+              <img class="fl-cat-glow" src="assets/images/cat-chocolate.png" alt="" aria-hidden="true">
+              <img class="fl-cat-img" src="assets/images/cat-chocolate.png" alt="Chocolate icon">
+            </div>
+            <div class="fl-cat-box">
+              <span class="fl-cat-label">Chocolate</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Simple and tasty recipes -->
+    <section id="recipes" class="fl-container fl-section-gap" aria-labelledby="simpleRecipesHeading">
+      <div class="text-center mx-auto mb-5" style="max-width: 706px;">
+        <h2 id="simpleRecipesHeading" class="fl-heading-lg mb-4">Simple and tasty recipes</h2>
+        <p class="fl-lead">
+          Discover approachable, flavor-packed dishes made with everyday ingredients—perfect for busy weeknights and relaxed weekend cooking.
+        </p>
+      </div>
+
+      <div id="categoryFilterStatus" class="d-none d-flex align-items-center justify-content-center gap-3 mb-4">
+        <span class="fw-medium" style="color: var(--fl-ink-muted);" data-filter-text></span>
+        <button type="button" class="btn btn-sm btn-outline-dark rounded-pill px-3" data-reset-filter>Show all</button>
+      </div>
+
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+        <!-- Card 1 -->
+        <div class="col" data-recipe-category="meat lunch">
+          <article class="fl-recipe-card">
+            <div class="fl-recipe-thumb">
+              <a href="recipe-details.html">
+                <img src="assets/images/recipe-wagyu-burger.jpg" alt="Big and Juicy Wagyu Beef Cheeseburger">
+              </a>
+              <button class="fl-heart-btn is-liked" type="button" data-recipe-id="simple-burger" aria-pressed="true" aria-label="Save Big and Juicy Wagyu Beef Cheeseburger">
+                <svg width="22" height="20" viewBox="0 0 24 22" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5A5.5 5.5 0 0 1 7.5 3c1.74 0 3.41.81 4.5 2.09A6 6 0 0 1 16.5 3 5.5 5.5 0 0 1 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+              </button>
+            </div>
+            <div class="fl-recipe-body">
+              <h3 class="fl-recipe-title"><a href="recipe-details.html">Big and Juicy Wagyu Beef Cheeseburger</a></h3>
+              <div class="fl-recipe-meta">
+                <span class="fl-meta-item">
+                  <svg class="fl-meta-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 1h6v2H9V1zm3 4a9 9 0 1 0 9 9 9 9 0 0 0-9-9zm1 10h-2V8h2v7z"/></svg>
+                  30 Minutes
+                </span>
+                <span class="fl-meta-item">
+                  <svg class="fl-meta-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 2v9a3 3 0 0 0 2 2.83V22h2v-8.17A3 3 0 0 0 13 11V2h-2v6H9V2H7zm9 0c-2 0-3 2.5-3 6v5h3v9h2V2h-2z"/></svg>
+                  Snack
+                </span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col" data-recipe-category="lunch meat">
+          <article class="fl-recipe-card">
+            <div class="fl-recipe-thumb">
+              <a href="recipe-details.html">
+                <img src="assets/images/recipe-roasted-salmon.jpg" alt="Fresh Lime Roasted Salmon with Ginger Sauce">
+              </a>
+              <button class="fl-heart-btn" type="button" data-recipe-id="simple-salmon" aria-pressed="false" aria-label="Save Fresh Lime Roasted Salmon with Ginger Sauce">
+                <svg width="22" height="20" viewBox="0 0 24 22" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5A5.5 5.5 0 0 1 7.5 3c1.74 0 3.41.81 4.5 2.09A6 6 0 0 1 16.5 3 5.5 5.5 0 0 1 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+              </button>
+            </div>
+            <div class="fl-recipe-body">
+              <h3 class="fl-recipe-title"><a href="recipe-details.html">Fresh Lime Roasted Salmon with Ginger Sauce</a></h3>
+              <div class="fl-recipe-meta">
+                <span class="fl-meta-item">
+                  <svg class="fl-meta-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 1h6v2H9V1zm3 4a9 9 0 1 0 9 9 9 9 0 0 0-9-9zm1 10h-2V8h2v7z"/></svg>
+                  30 Minutes
+                </span>
+                <span class="fl-meta-item">
+                  <svg class="fl-meta-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 2v9a3 3 0 0 0 2 2.83V22h2v-8.17A3 3 0 0 0 13 11V2h-2v6H9V2H7zm9 0c-2 0-3 2.5-3 6v5h3v9h2V2h-2z"/></svg>
+                  Fish
+                </span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col" data-recipe-category="breakfast dessert">
+          <article class="fl-recipe-card">
+            <div class="fl-recipe-thumb">
+              <a href="recipe-details.html">
+                <img src="assets/images/recipe-strawberry-pancake.jpg" alt="Strawberry Oatmeal Pancake with Honey Syrup">
+              </a>
+              <button class="fl-heart-btn" type="button" data-recipe-id="simple-strawberry-pancake" aria-pressed="false" aria-label="Save Strawberry Oatmeal Pancake with Honey Syrup">
+                <svg width="22" height="20" viewBox="0 0 24 22" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5A5.5 5.5 0 0 1 7.5 3c1.74 0 3.41.81 4.5 2.09A6 6 0 0 1 16.5 3 5.5 5.5 0 0 1 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+              </button>
+            </div>
+            <div class="fl-recipe-body">
+              <h3 class="fl-recipe-title"><a href="recipe-details.html">Strawberry Oatmeal Pancake with Honey Syrup</a></h3>
+              <div class="fl-recipe-meta">
+                <span class="fl-meta-item">
+                  <svg class="fl-meta-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 1h6v2H9V1zm3 4a9 9 0 1 0 9 9 9 9 0 0 0-9-9zm1 10h-2V8h2v7z"/></svg>
+                  30 Minutes
+                </span>
+                <span class="fl-meta-item">
+                  <svg class="fl-meta-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 2v9a3 3 0 0 0 2 2.83V22h2v-8.17A3 3 0 0 0 13 11V2h-2v6H9V2H7zm9 0c-2 0-3 2.5-3 6v5h3v9h2V2h-2z"/></svg>
+                  Breakfast
+                </span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="col" data-recipe-category="vegan lunch">
+          <article class="fl-recipe-card">
+            <div class="fl-recipe-thumb">
+              <a href="recipe-details.html">
+                <img src="assets/images/recipe-mayonnaise-salad.jpg" alt="Fresh and Healthy Mixed Mayonnaise Salad">
+              </a>
+              <button class="fl-heart-btn is-liked" type="button" data-recipe-id="simple-mayo-salad" aria-pressed="true" aria-label="Save Fresh and Healthy Mixed Mayonnaise Salad">
+                <svg width="22" height="20" viewBox="0 0 24 22" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5A5.5 5.5 0 0 1 7.5 3c1.74 0 3.41.81 4.5 2.09A6 6 0 0 1 16.5 3 5.5 5.5 0 0 1 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+              </button>
+            </div>
+            <div class="fl-recipe-body">
+              <h3 class="fl-recipe-title"><a href="recipe-details.html">Fresh and Healthy Mixed Mayonnaise Salad</a></h3>
+              <div class="fl-recipe-meta">
+                <span class="fl-meta-item">
+                  <svg class="fl-meta-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 1h6v2H9V1zm3 4a9 9 0 1 0 9 9 9 9 0 0 0-9-9zm1 10h-2V8h2v7z"/></svg>
+                  30 Minutes
+                </span>
+                <span class="fl-meta-item">
+                  <svg class="fl-meta-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 2v9a3 3 0 0 0 2 2.83V22h2v-8.17A3 3 0 0 0 13 11V2h-2v6H9V2H7zm9 0c-2 0-3 2.5-3 6v5h3v9h2V2h-2z"/></svg>
+                  Healthy
+                </span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="col" data-recipe-category="meat lunch">
+          <article class="fl-recipe-card">
+            <div class="fl-recipe-thumb">
+              <a href="recipe-details.html">
+                <img src="assets/images/recipe-chicken-meatballs.jpg" alt="Chicken Meatballs with Cream Cheese">
+              </a>
+              <button class="fl-heart-btn" type="button" data-recipe-id="simple-meatballs" aria-pressed="false" aria-label="Save Chicken Meatballs with Cream Cheese">
+                <svg width="22" height="20" viewBox="0 0 24 22" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5A5.5 5.5 0 0 1 7.5 3c1.74 0 3.41.81 4.5 2.09A6 6 0 0 1 16.5 3 5.5 5.5 0 0 1 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+              </button>
+            </div>
+            <div class="fl-recipe-body">
+              <h3 class="fl-recipe-title"><a href="recipe-details.html">Chicken Meatballs with Cream Cheese</a></h3>
+              <div class="fl-recipe-meta">
+                <span class="fl-meta-item">
+                  <svg class="fl-meta-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 1h6v2H9V1zm3 4a9 9 0 1 0 9 9 9 9 0 0 0-9-9zm1 10h-2V8h2v7z"/></svg>
+                  30 Minutes
+                </span>
+                <span class="fl-meta-item">
+                  <svg class="fl-meta-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 2v9a3 3 0 0 0 2 2.83V22h2v-8.17A3 3 0 0 0 13 11V2h-2v6H9V2H7zm9 0c-2 0-3 2.5-3 6v5h3v9h2V2h-2z"/></svg>
+                  Meat
+                </span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Promo Ad Card (Slot 6 matching Figma layout) -->
+        <div class="col" data-recipe-category="all" data-is-ad="true">
+          <aside class="fl-ad-card" aria-label="Healthy food reminder">
+            <h3 class="fl-ad-title">Don’t forget to eat<br>healthy food</h3>
+            <img class="fl-ad-img" src="assets/images/ad-healthy-food-bowl.png" alt="Fresh healthy salad bowl">
+            <a class="fl-ad-link" href="index.html">www.foodieland.com</a>
+          </aside>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="col" data-recipe-category="breakfast dessert chocolate">
+          <article class="fl-recipe-card">
+            <div class="fl-recipe-thumb">
+              <a href="recipe-details.html">
+                <img src="assets/images/recipe-fruity-pancake.jpg" alt="Fruity Pancake with Orange &amp; Blueberry">
+              </a>
+              <button class="fl-heart-btn is-liked" type="button" data-recipe-id="simple-fruity-pancake" aria-pressed="true" aria-label="Save Fruity Pancake with Orange and Blueberry">
+                <svg width="22" height="20" viewBox="0 0 24 22" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5A5.5 5.5 0 0 1 7.5 3c1.74 0 3.41.81 4.5 2.09A6 6 0 0 1 16.5 3 5.5 5.5 0 0 1 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+              </button>
+            </div>
+            <div class="fl-recipe-body">
+              <h3 class="fl-recipe-title"><a href="recipe-details.html">Fruity Pancake with Orange &amp; Blueberry</a></h3>
+              <div class="fl-recipe-meta">
+                <span class="fl-meta-item">
+                  <svg class="fl-meta-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 1h6v2H9V1zm3 4a9 9 0 1 0 9 9 9 9 0 0 0-9-9zm1 10h-2V8h2v7z"/></svg>
+                  30 Minutes
+                </span>
+                <span class="fl-meta-item">
+                  <svg class="fl-meta-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 2v9a3 3 0 0 0 2 2.83V22h2v-8.17A3 3 0 0 0 13 11V2h-2v6H9V2H7zm9 0c-2 0-3 2.5-3 6v5h3v9h2V2h-2z"/></svg>
+                  Sweet
+                </span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 7 -->
+        <div class="col" data-recipe-category="lunch meat">
+          <article class="fl-recipe-card">
+            <div class="fl-recipe-thumb">
+              <a href="recipe-details.html">
+                <img src="assets/images/recipe-one-pot-chicken-rice.jpg" alt="The Best Easy One Pot Chicken and Rice">
+              </a>
+              <button class="fl-heart-btn" type="button" data-recipe-id="simple-one-pot" aria-pressed="false" aria-label="Save The Best Easy One Pot Chicken and Rice">
+                <svg width="22" height="20" viewBox="0 0 24 22" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5A5.5 5.5 0 0 1 7.5 3c1.74 0 3.41.81 4.5 2.09A6 6 0 0 1 16.5 3 5.5 5.5 0 0 1 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+              </button>
+            </div>
+            <div class="fl-recipe-body">
+              <h3 class="fl-recipe-title"><a href="recipe-details.html">The Best Easy One Pot Chicken and Rice</a></h3>
+              <div class="fl-recipe-meta">
+                <span class="fl-meta-item">
+                  <svg class="fl-meta-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 1h6v2H9V1zm3 4a9 9 0 1 0 9 9 9 9 0 0 0-9-9zm1 10h-2V8h2v7z"/></svg>
+                  30 Minutes
+                </span>
+                <span class="fl-meta-item">
+                  <svg class="fl-meta-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 2v9a3 3 0 0 0 2 2.83V22h2v-8.17A3 3 0 0 0 13 11V2h-2v6H9V2H7zm9 0c-2 0-3 2.5-3 6v5h3v9h2V2h-2z"/></svg>
+                  Snack
+                </span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 8 -->
+        <div class="col" data-recipe-category="lunch meat">
+          <article class="fl-recipe-card">
+            <div class="fl-recipe-thumb">
+              <a href="recipe-details.html">
+                <img src="assets/images/recipe-creamy-chicken-pasta.jpg" alt="The Creamiest Creamy Chicken and Bacon Pasta">
+              </a>
+              <button class="fl-heart-btn" type="button" data-recipe-id="simple-pasta" aria-pressed="false" aria-label="Save The Creamiest Creamy Chicken and Bacon Pasta">
+                <svg width="22" height="20" viewBox="0 0 24 22" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5A5.5 5.5 0 0 1 7.5 3c1.74 0 3.41.81 4.5 2.09A6 6 0 0 1 16.5 3 5.5 5.5 0 0 1 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+              </button>
+            </div>
+            <div class="fl-recipe-body">
+              <h3 class="fl-recipe-title"><a href="recipe-details.html">The Creamiest Creamy Chicken and Bacon Pasta</a></h3>
+              <div class="fl-recipe-meta">
+                <span class="fl-meta-item">
+                  <svg class="fl-meta-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 1h6v2H9V1zm3 4a9 9 0 1 0 9 9 9 9 0 0 0-9-9zm1 10h-2V8h2v7z"/></svg>
+                  30 Minutes
+                </span>
+                <span class="fl-meta-item">
+                  <svg class="fl-meta-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 2v9a3 3 0 0 0 2 2.83V22h2v-8.17A3 3 0 0 0 13 11V2h-2v6H9V2H7zm9 0c-2 0-3 2.5-3 6v5h3v9h2V2h-2z"/></svg>
+                  Noodles
+                </span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chef / Learn More Section -->
+    <section id="about" class="fl-container fl-section-gap" aria-labelledby="chefHeading">
+      <div class="row align-items-center g-4 g-lg-5">
+        <div class="col-lg-5">
+          <h2 id="chefHeading" class="fl-heading-lg mb-4">Everyone can be a chef in their own kitchen</h2>
+          <p class="fl-lead mb-5" style="max-width: 508px;">
+            Step-by-step guides, simple pantry tips, and chef-tested techniques help home cooks turn fresh ingredients into unforgettable meals every day.
+          </p>
+          <a class="fl-btn-dark" href="blog-post.html" style="padding: 19px 52px;">Learn More</a>
+        </div>
+        <div class="col-lg-7">
+          <div class="fl-chef-visual">
+            <img class="fl-float-item fl-float-meat" src="assets/images/cat-meat.png" alt="" aria-hidden="true">
+            <img class="fl-float-item fl-float-onion" src="assets/images/deco-onion.png" alt="" aria-hidden="true">
+            <img class="fl-float-item fl-float-vegan" src="assets/images/cat-vegan.png" alt="" aria-hidden="true">
+            <img class="fl-float-item fl-float-tomato" src="assets/images/deco-tomato.png" alt="" aria-hidden="true">
+            <div class="fl-chef-backdrop">
+              <img class="fl-chef-img" src="assets/images/chef-hero.png" alt="Smiling chef presenting a fresh plate">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Instagram Feed Section -->
+    <section class="fl-instagram-section fl-section-gap" aria-labelledby="igHeading">
+      <div class="fl-container">
+        <div class="text-center mx-auto mb-5" style="max-width: 840px;">
+          <h2 id="igHeading" class="fl-heading-lg mb-4">Check out @foodieland on Instagram</h2>
+          <p class="fl-lead">
+            Follow our daily kitchen snapshots, behind-the-scenes prep tips, and vibrant plated recipes shared by our growing community.
+          </p>
+        </div>
+
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4 mt-2">
+          <!-- Post 1 -->
+          <div class="col">
+            <article class="fl-ig-card">
+              <div class="fl-ig-header">
+                <div class="d-flex align-items-center gap-2">
+                  <img class="fl-ig-avatar" src="assets/images/ig-profile-avatar.jpg" alt="Foodieland profile">
+                  <div>
+                    <div class="fl-ig-username">
+                      Foodieland.
+                      <svg width="10" height="10" viewBox="0 0 12 12" fill="none" aria-hidden="true"><circle cx="6" cy="6" r="6" fill="#3897F0"/><path d="M3.5 6.2 5.2 7.9 8.6 4.4" stroke="#fff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <div class="fl-ig-location">Tokyo, Japan</div>
+                  </div>
+                </div>
+                <span aria-hidden="true" style="font-size: 12px; letter-spacing: 1px;">•••</span>
+              </div>
+              <div class="fl-ig-photo-wrap">
+                <img src="assets/images/ig-post-1.jpg" alt="Vibrant vegetable salad dish">
+                <span class="fl-ig-counter">1/3</span>
+              </div>
+              <div class="fl-ig-body">
+                <div class="fl-ig-actions">
+                  <div class="d-flex align-items-center gap-3">
+                    <button type="button" class="fl-ig-action-btn" data-ig-like aria-pressed="false" aria-label="Like post">
+                      <svg width="18" height="16" viewBox="0 0 24 22" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20s-8.5-5.3-8.5-11.2A4.8 4.8 0 0 1 12 6a4.8 4.8 0 0 1 8.5 2.8C20.5 14.7 12 20 12 20z"/></svg>
+                    </button>
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.1 7.5L3 21l2-5.7A8.5 8.5 0 1 1 21 11.5z"/></svg>
+                    <svg width="17" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                  </div>
+                  <div class="fl-ig-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                  <svg width="15" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+                </div>
+                <div class="fl-ig-likes">
+                  <img src="assets/images/ig-liker-avatar.jpg" alt="">
+                  <span>Liked by <strong>craig_love</strong> and <strong data-ig-count data-base-count="44686">44,686</strong> others</span>
+                </div>
+                <p class="fl-ig-caption"><strong>Foodieland.</strong> Fresh vegetable dishes packed with crisp texture and essential vitamins for every table.</p>
+                <div class="fl-ig-date">September 19</div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Post 2 -->
+          <div class="col">
+            <article class="fl-ig-card">
+              <div class="fl-ig-header">
+                <div class="d-flex align-items-center gap-2">
+                  <img class="fl-ig-avatar" src="assets/images/ig-profile-avatar.jpg" alt="Foodieland profile">
+                  <div>
+                    <div class="fl-ig-username">
+                      Foodieland.
+                      <svg width="10" height="10" viewBox="0 0 12 12" fill="none" aria-hidden="true"><circle cx="6" cy="6" r="6" fill="#3897F0"/><path d="M3.5 6.2 5.2 7.9 8.6 4.4" stroke="#fff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <div class="fl-ig-location">Tokyo, Japan</div>
+                  </div>
+                </div>
+                <span aria-hidden="true" style="font-size: 12px; letter-spacing: 1px;">•••</span>
+              </div>
+              <div class="fl-ig-photo-wrap">
+                <img src="assets/images/ig-post-2.jpg" alt="Sweet pancakes drizzled with syrup">
+                <span class="fl-ig-counter">1/3</span>
+              </div>
+              <div class="fl-ig-body">
+                <div class="fl-ig-actions">
+                  <div class="d-flex align-items-center gap-3">
+                    <button type="button" class="fl-ig-action-btn" data-ig-like aria-pressed="false" aria-label="Like post">
+                      <svg width="18" height="16" viewBox="0 0 24 22" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20s-8.5-5.3-8.5-11.2A4.8 4.8 0 0 1 12 6a4.8 4.8 0 0 1 8.5 2.8C20.5 14.7 12 20 12 20z"/></svg>
+                    </button>
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.1 7.5L3 21l2-5.7A8.5 8.5 0 1 1 21 11.5z"/></svg>
+                    <svg width="17" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                  </div>
+                  <div class="fl-ig-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                  <svg width="15" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+                </div>
+                <div class="fl-ig-likes">
+                  <img src="assets/images/ig-liker-avatar.jpg" alt="">
+                  <span>Liked by <strong>craig_love</strong> and <strong data-ig-count data-base-count="44686">44,686</strong> others</span>
+                </div>
+                <p class="fl-ig-caption"><strong>Foodieland.</strong> Sweet food can bring someone into happiness as long as they don’t eat too much.</p>
+                <div class="fl-ig-date">September 19</div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Post 3 -->
+          <div class="col">
+            <article class="fl-ig-card">
+              <div class="fl-ig-header">
+                <div class="d-flex align-items-center gap-2">
+                  <img class="fl-ig-avatar" src="assets/images/ig-profile-avatar.jpg" alt="Foodieland profile">
+                  <div>
+                    <div class="fl-ig-username">
+                      Foodieland.
+                      <svg width="10" height="10" viewBox="0 0 12 12" fill="none" aria-hidden="true"><circle cx="6" cy="6" r="6" fill="#3897F0"/><path d="M3.5 6.2 5.2 7.9 8.6 4.4" stroke="#fff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <div class="fl-ig-location">Tokyo, Japan</div>
+                  </div>
+                </div>
+                <span aria-hidden="true" style="font-size: 12px; letter-spacing: 1px;">•••</span>
+              </div>
+              <div class="fl-ig-photo-wrap">
+                <img src="assets/images/ig-post-3.jpg" alt="Prepping fresh ingredients before cooking">
+                <span class="fl-ig-counter">1/3</span>
+              </div>
+              <div class="fl-ig-body">
+                <div class="fl-ig-actions">
+                  <div class="d-flex align-items-center gap-3">
+                    <button type="button" class="fl-ig-action-btn" data-ig-like aria-pressed="false" aria-label="Like post">
+                      <svg width="18" height="16" viewBox="0 0 24 22" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20s-8.5-5.3-8.5-11.2A4.8 4.8 0 0 1 12 6a4.8 4.8 0 0 1 8.5 2.8C20.5 14.7 12 20 12 20z"/></svg>
+                    </button>
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.1 7.5L3 21l2-5.7A8.5 8.5 0 1 1 21 11.5z"/></svg>
+                    <svg width="17" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                  </div>
+                  <div class="fl-ig-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                  <svg width="15" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+                </div>
+                <div class="fl-ig-likes">
+                  <img src="assets/images/ig-liker-avatar.jpg" alt="">
+                  <span>Liked by <strong>craig_love</strong> and <strong data-ig-count data-base-count="44686">44,686</strong> others</span>
+                </div>
+                <p class="fl-ig-caption"><strong>Foodieland.</strong> What do you do before starting to cook? Prepare the tools or ingredients first?</p>
+                <div class="fl-ig-date">September 19</div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Post 4 -->
+          <div class="col">
+            <article class="fl-ig-card">
+              <div class="fl-ig-header">
+                <div class="d-flex align-items-center gap-2">
+                  <img class="fl-ig-avatar" src="assets/images/ig-profile-avatar.jpg" alt="Foodieland profile">
+                  <div>
+                    <div class="fl-ig-username">
+                      Foodieland.
+                      <svg width="10" height="10" viewBox="0 0 12 12" fill="none" aria-hidden="true"><circle cx="6" cy="6" r="6" fill="#3897F0"/><path d="M3.5 6.2 5.2 7.9 8.6 4.4" stroke="#fff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <div class="fl-ig-location">Tokyo, Japan</div>
+                  </div>
+                </div>
+                <span aria-hidden="true" style="font-size: 12px; letter-spacing: 1px;">•••</span>
+              </div>
+              <div class="fl-ig-photo-wrap">
+                <img src="assets/images/ig-post-4.jpg" alt="Seared steak plated for dinner">
+                <span class="fl-ig-counter">1/3</span>
+              </div>
+              <div class="fl-ig-body">
+                <div class="fl-ig-actions">
+                  <div class="d-flex align-items-center gap-3">
+                    <button type="button" class="fl-ig-action-btn" data-ig-like aria-pressed="false" aria-label="Like post">
+                      <svg width="18" height="16" viewBox="0 0 24 22" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20s-8.5-5.3-8.5-11.2A4.8 4.8 0 0 1 12 6a4.8 4.8 0 0 1 8.5 2.8C20.5 14.7 12 20 12 20z"/></svg>
+                    </button>
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.1 7.5L3 21l2-5.7A8.5 8.5 0 1 1 21 11.5z"/></svg>
+                    <svg width="17" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                  </div>
+                  <div class="fl-ig-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                  <svg width="15" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+                </div>
+                <div class="fl-ig-likes">
+                  <img src="assets/images/ig-liker-avatar.jpg" alt="">
+                  <span>Liked by <strong>craig_love</strong> and <strong data-ig-count data-base-count="44686">44,686</strong> others</span>
+                </div>
+                <p class="fl-ig-caption"><strong>Foodieland.</strong> Steak is never wrong—always a great centerpiece for a cozy dinner at home.</p>
+                <div class="fl-ig-date">September 19</div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="text-center mt-5 pt-3">
+          <a class="fl-btn-dark" href="https://instagram.com" target="_blank" rel="noopener noreferrer" style="padding: 18px 34px;">
+            Visit Our Instagram
+            <svg width="20" height="20" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1.5" y="1.5" width="19" height="19" rx="5.5"/><circle cx="11" cy="11" r="4.2"/><circle cx="16.4" cy="5.6" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- More Recipes -->
+    <section class="fl-container fl-section-gap" aria-labelledby="moreRecipesHeading">
+      <div class="row align-items-center g-4 mb-5">
+        <div class="col-lg-6">
+          <h2 id="moreRecipesHeading" class="fl-heading-lg mb-0">Try this delicious recipe<br class="d-none d-md-inline"> to make your day</h2>
+        </div>
+        <div class="col-lg-6">
+          <p class="fl-lead">
+            From bright tropical bowls to savory comfort classics, explore quick crowd-pleasing meals ready in thirty minutes or less.
+          </p>
+        </div>
+      </div>
+
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4 gy-5">
+        <div class="col">
+          <article class="fl-mini-card">
+            <div class="fl-mini-thumb">
+              <a href="recipe-details.html"><img src="assets/images/more-fruit-salad.jpg" alt="Mixed Tropical Fruit Salad with Superfood Boosts"></a>
+              <button class="fl-heart-btn is-liked" type="button" data-recipe-id="more-fruit" aria-pressed="true" aria-label="Save Mixed Tropical Fruit Salad">
+                <svg width="20" height="18" viewBox="0 0 24 22" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5A5.5 5.5 0 0 1 7.5 3c1.74 0 3.41.81 4.5 2.09A6 6 0 0 1 16.5 3 5.5 5.5 0 0 1 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+              </button>
+            </div>
+            <h3 class="fl-mini-title"><a href="recipe-details.html">Mixed Tropical Fruit Salad with Superfood Boosts</a></h3>
+            <div class="fl-mini-meta">
+              <span class="fl-meta-item"><svg class="fl-meta-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 1h6v2H9V1zm3 4a9 9 0 1 0 9 9 9 9 0 0 0-9-9zm1 10h-2V8h2v7z"/></svg>30 Minutes</span>
+              <span class="fl-meta-item"><svg class="fl-meta-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 2v9a3 3 0 0 0 2 2.83V22h2v-8.17A3 3 0 0 0 13 11V2h-2v6H9V2H7zm9 0c-2 0-3 2.5-3 6v5h3v9h2V2h-2z"/></svg>Healthy</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="col">
+          <article class="fl-mini-card">
+            <div class="fl-mini-thumb">
+              <a href="recipe-details.html"><img src="assets/images/more-wagyu-cheeseburger.jpg" alt="Big and Juicy Wagyu Beef Cheeseburger"></a>
+              <button class="fl-heart-btn" type="button" data-recipe-id="more-wagyu" aria-pressed="false" aria-label="Save Big and Juicy Wagyu Beef Cheeseburger">
+                <svg width="20" height="18" viewBox="0 0 24 22" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5A5.5 5.5 0 0 1 7.5 3c1.74 0 3.41.81 4.5 2.09A6 6 0 0 1 16.5 3 5.5 5.5 0 0 1 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+              </button>
+            </div>
+            <h3 class="fl-mini-title"><a href="recipe-details.html">Big and Juicy Wagyu Beef Cheeseburger</a></h3>
+            <div class="fl-mini-meta">
+              <span class="fl-meta-item"><svg class="fl-meta-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 1h6v2H9V1zm3 4a9 9 0 1 0 9 9 9 9 0 0 0-9-9zm1 10h-2V8h2v7z"/></svg>30 Minutes</span>
+              <span class="fl-meta-item"><svg class="fl-meta-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 2v9a3 3 0 0 0 2 2.83V22h2v-8.17A3 3 0 0 0 13 11V2h-2v6H9V2H7zm9 0c-2 0-3 2.5-3 6v5h3v9h2V2h-2z"/></svg>Western</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="col">
+          <article class="fl-mini-card">
+            <div class="fl-mini-thumb">
+              <a href="recipe-details.html"><img src="assets/images/more-japanese-fried-rice.jpg" alt="Healthy Japanese Fried Rice with Asparagus"></a>
+              <button class="fl-heart-btn is-liked" type="button" data-recipe-id="more-fried-rice" aria-pressed="true" aria-label="Save Healthy Japanese Fried Rice">
+                <svg width="20" height="18" viewBox="0 0 24 22" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5A5.5 5.5 0 0 1 7.5 3c1.74 0 3.41.81 4.5 2.09A6 6 0 0 1 16.5 3 5.5 5.5 0 0 1 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+              </button>
+            </div>
+            <h3 class="fl-mini-title"><a href="recipe-details.html">Healthy Japanese Fried Rice with Asparagus</a></h3>
+            <div class="fl-mini-meta">
+              <span class="fl-meta-item"><svg class="fl-meta-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 1h6v2H9V1zm3 4a9 9 0 1 0 9 9 9 9 0 0 0-9-9zm1 10h-2V8h2v7z"/></svg>30 Minutes</span>
+              <span class="fl-meta-item"><svg class="fl-meta-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 2v9a3 3 0 0 0 2 2.83V22h2v-8.17A3 3 0 0 0 13 11V2h-2v6H9V2H7zm9 0c-2 0-3 2.5-3 6v5h3v9h2V2h-2z"/></svg>Healthy</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="col">
+          <article class="fl-mini-card">
+            <div class="fl-mini-thumb">
+              <a href="recipe-details.html"><img src="assets/images/more-cauliflower-taco.jpg" alt="Cauliflower Walnut Vegetarian Taco Meat"></a>
+              <button class="fl-heart-btn" type="button" data-recipe-id="more-taco" aria-pressed="false" aria-label="Save Cauliflower Walnut Vegetarian Taco Meat">
+                <svg width="20" height="18" viewBox="0 0 24 22" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5A5.5 5.5 0 0 1 7.5 3c1.74 0 3.41.81 4.5 2.09A6 6 0 0 1 16.5 3 5.5 5.5 0 0 1 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+              </button>
+            </div>
+            <h3 class="fl-mini-title"><a href="recipe-details.html">Cauliflower Walnut Vegetarian Taco Meat</a></h3>
+            <div class="fl-mini-meta">
+              <span class="fl-meta-item"><svg class="fl-meta-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 1h6v2H9V1zm3 4a9 9 0 1 0 9 9 9 9 0 0 0-9-9zm1 10h-2V8h2v7z"/></svg>30 Minutes</span>
+              <span class="fl-meta-item"><svg class="fl-meta-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 2v9a3 3 0 0 0 2 2.83V22h2v-8.17A3 3 0 0 0 13 11V2h-2v6H9V2H7zm9 0c-2 0-3 2.5-3 6v5h3v9h2V2h-2z"/></svg>Eastern</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="col">
+          <article class="fl-mini-card">
+            <div class="fl-mini-thumb">
+              <a href="recipe-details.html"><img src="assets/images/more-rainbow-salad.jpg" alt="Rainbow Chicken Salad with Almond Honey Mustard Dressing"></a>
+              <button class="fl-heart-btn is-liked" type="button" data-recipe-id="more-rainbow" aria-pressed="true" aria-label="Save Rainbow Chicken Salad">
+                <svg width="20" height="18" viewBox="0 0 24 22" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5A5.5 5.5 0 0 1 7.5 3c1.74 0 3.41.81 4.5 2.09A6 6 0 0 1 16.5 3 5.5 5.5 0 0 1 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+              </button>
+            </div>
+            <h3 class="fl-mini-title"><a href="recipe-details.html">Rainbow Chicken Salad with Almond Honey Mustard Dressing</a></h3>
+            <div class="fl-mini-meta">
+              <span class="fl-meta-item"><svg class="fl-meta-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 1h6v2H9V1zm3 4a9 9 0 1 0 9 9 9 9 0 0 0-9-9zm1 10h-2V8h2v7z"/></svg>30 Minutes</span>
+              <span class="fl-meta-item"><svg class="fl-meta-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 2v9a3 3 0 0 0 2 2.83V22h2v-8.17A3 3 0 0 0 13 11V2h-2v6H9V2H7zm9 0c-2 0-3 2.5-3 6v5h3v9h2V2h-2z"/></svg>Healthy</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="col">
+          <article class="fl-mini-card">
+            <div class="fl-mini-thumb">
+              <a href="recipe-details.html"><img src="assets/images/more-bbq-sandwiches.jpg" alt="Barbeque Spicy Sandwiches with Chips"></a>
+              <button class="fl-heart-btn" type="button" data-recipe-id="more-bbq" aria-pressed="false" aria-label="Save Barbeque Spicy Sandwiches with Chips">
+                <svg width="20" height="18" viewBox="0 0 24 22" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5A5.5 5.5 0 0 1 7.5 3c1.74 0 3.41.81 4.5 2.09A6 6 0 0 1 16.5 3 5.5 5.5 0 0 1 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+              </button>
+            </div>
+            <h3 class="fl-mini-title"><a href="recipe-details.html">Barbeque Spicy Sandwiches with Chips</a></h3>
+            <div class="fl-mini-meta">
+              <span class="fl-meta-item"><svg class="fl-meta-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 1h6v2H9V1zm3 4a9 9 0 1 0 9 9 9 9 0 0 0-9-9zm1 10h-2V8h2v7z"/></svg>30 Minutes</span>
+              <span class="fl-meta-item"><svg class="fl-meta-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 2v9a3 3 0 0 0 2 2.83V22h2v-8.17A3 3 0 0 0 13 11V2h-2v6H9V2H7zm9 0c-2 0-3 2.5-3 6v5h3v9h2V2h-2z"/></svg>Snack</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="col">
+          <article class="fl-mini-card">
+            <div class="fl-mini-thumb">
+              <a href="recipe-details.html"><img src="assets/images/more-vegan-lettuce-wraps.jpg" alt="Firecracker Vegan Lettuce Wraps - Spicy!"></a>
+              <button class="fl-heart-btn" type="button" data-recipe-id="more-wraps" aria-pressed="false" aria-label="Save Firecracker Vegan Lettuce Wraps">
+                <svg width="20" height="18" viewBox="0 0 24 22" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5A5.5 5.5 0 0 1 7.5 3c1.74 0 3.41.81 4.5 2.09A6 6 0 0 1 16.5 3 5.5 5.5 0 0 1 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+              </button>
+            </div>
+            <h3 class="fl-mini-title"><a href="recipe-details.html">Firecracker Vegan Lettuce Wraps - Spicy!</a></h3>
+            <div class="fl-mini-meta">
+              <span class="fl-meta-item"><svg class="fl-meta-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 1h6v2H9V1zm3 4a9 9 0 1 0 9 9 9 9 0 0 0-9-9zm1 10h-2V8h2v7z"/></svg>30 Minutes</span>
+              <span class="fl-meta-item"><svg class="fl-meta-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 2v9a3 3 0 0 0 2 2.83V22h2v-8.17A3 3 0 0 0 13 11V2h-2v6H9V2H7zm9 0c-2 0-3 2.5-3 6v5h3v9h2V2h-2z"/></svg>Seafood</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="col">
+          <article class="fl-mini-card">
+            <div class="fl-mini-thumb">
+              <a href="recipe-details.html"><img src="assets/images/more-chicken-ramen.jpg" alt="Chicken Ramen Soup with Mushroom"></a>
+              <button class="fl-heart-btn is-liked" type="button" data-recipe-id="more-ramen" aria-pressed="true" aria-label="Save Chicken Ramen Soup with Mushroom">
+                <svg width="20" height="18" viewBox="0 0 24 22" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5A5.5 5.5 0 0 1 7.5 3c1.74 0 3.41.81 4.5 2.09A6 6 0 0 1 16.5 3 5.5 5.5 0 0 1 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+              </button>
+            </div>
+            <h3 class="fl-mini-title"><a href="recipe-details.html">Chicken Ramen Soup with Mushroom</a></h3>
+            <div class="fl-mini-meta">
+              <span class="fl-meta-item"><svg class="fl-meta-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 1h6v2H9V1zm3 4a9 9 0 1 0 9 9 9 9 0 0 0-9-9zm1 10h-2V8h2v7z"/></svg>30 Minutes</span>
+              <span class="fl-meta-item"><svg class="fl-meta-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 2v9a3 3 0 0 0 2 2.83V22h2v-8.17A3 3 0 0 0 13 11V2h-2v6H9V2H7zm9 0c-2 0-3 2.5-3 6v5h3v9h2V2h-2z"/></svg>Japanese</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Subscribe Card -->
+    <section class="fl-container fl-section-gap fl-subscribe-section" aria-labelledby="subscribeHeading">
+      <div class="fl-subscribe-card">
+        <img class="fl-sub-deco-left" src="assets/images/subscribe-veggies-left.png" alt="" aria-hidden="true">
+        <img class="fl-sub-deco-leaf" src="assets/images/subscribe-rucola.png" alt="" aria-hidden="true">
+        <img class="fl-sub-deco-right" src="assets/images/subscribe-plate-right.png" alt="" aria-hidden="true">
+        <div class="fl-subscribe-inner">
+          <h2 id="subscribeHeading" class="fl-heading-lg mb-4">Deliciousness to your inbox</h2>
+          <p class="fl-lead">
+            Get our newest weekly recipes, seasonal ingredient guides, and simple kitchen tips delivered straight to your email.
+          </p>
+          <form class="fl-subscribe-form" novalidate>
+            <label for="newsletterEmailHome" class="visually-hidden">Email address</label>
+            <input id="newsletterEmailHome" type="email" placeholder="Your email address..." required>
+            <button type="submit" class="fl-btn-dark">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="fl-footer">
+    <div class="fl-container">
+      <div class="fl-footer-top d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
+        <div>
+          <a class="fl-brand mb-3" href="index.html">Foodieland<span class="fl-dot">.</span></a>
+          <p class="fl-lead mb-0" style="max-width: 400px;">Simple recipes, fresh ingredients, and joyful cooking made for every home kitchen.</p>
+        </div>
+        <nav class="fl-footer-links" aria-label="Footer Navigation">
+          <a href="recipe-details.html">Recipes</a>
+          <a href="blog.html">Blog</a>
+          <a href="contact.html">Contact</a>
+          <a href="#about">About us</a>
+        </nav>
+      </div>
+      <div class="fl-footer-bottom row align-items-center gy-3">
+        <div class="col-md-4 d-none d-md-block"></div>
+        <div class="col-md-4 text-center">
+          <p class="fl-copyright mb-0">© 2026 Foodieland. Design by <span class="fl-credit">Flowbase</span></p>
+        </div>
+        <div class="col-md-4 d-flex justify-content-center justify-content-md-end">
+          <div class="fl-social">
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+              <svg width="10" height="20" viewBox="0 0 10 20" fill="currentColor" aria-hidden="true"><path d="M6.5 20v-9h3l.5-3.5H6.5V5.3c0-1 .3-1.7 1.8-1.7h1.9V.4C9.9.3 8.8.2 7.5.2 4.8.2 3 1.8 3 4.9v2.6H0V11h3v9h3.5z"/></svg>
+            </a>
+            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+              <svg width="22" height="18" viewBox="0 0 22 18" fill="currentColor" aria-hidden="true"><path d="M22 2.1a9.2 9.2 0 0 1-2.6.7A4.5 4.5 0 0 0 21.4.3a9 9 0 0 1-2.9 1.1A4.5 4.5 0 0 0 10.8 5.5 12.8 12.8 0 0 1 1.5.8a4.5 4.5 0 0 0 1.4 6A4.4 4.4 0 0 1 .9 6.2v.1a4.5 4.5 0 0 0 3.6 4.4 4.5 4.5 0 0 1-2 .1 4.5 4.5 0 0 0 4.2 3.1A9 9 0 0 1 0 15.8 12.8 12.8 0 0 0 6.9 18c8.3 0 12.8-6.9 12.8-12.8v-.6A9.1 9.1 0 0 0 22 2.1z"/></svg>
+            </a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1.5" y="1.5" width="19" height="19" rx="5.5"/><circle cx="11" cy="11" r="4.2"/><circle cx="16.4" cy="5.6" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

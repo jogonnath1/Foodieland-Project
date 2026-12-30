@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23000'/%3E%3Ctext x='24' y='46' font-family='Georgia,serif' font-size='40' font-style='italic' fill='%23fff'%3EF%3C/text%3E%3Ccircle cx='49' cy='43' r='5' fill='%23ff7426'/%3E%3C/svg%3E">
+  <title>Contact us — Foodieland.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Lobster&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="fl-header">
+    <nav class="navbar navbar-expand-lg fl-navbar" aria-label="Primary Navigation">
+      <div class="fl-container w-100 d-flex flex-wrap align-items-center justify-content-between">
+        <a class="fl-brand" href="index.html">Foodieland<span class="fl-dot">.</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav mx-auto fl-nav-links mb-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="recipe-details.html">Recipes</a></li>
+            <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="contact.html">Contact</a></li>
+            <li class="nav-item"><a class="nav-link" href="index.html#about">About us</a></li>
+          </ul>
+          <div class="fl-social mt-3 mt-lg-0">
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg width="10" height="20" viewBox="0 0 10 20" fill="currentColor" aria-hidden="true"><path d="M6.5 20v-9h3l.5-3.5H6.5V5.3c0-1 .3-1.7 1.8-1.7h1.9V.4C9.9.3 8.8.2 7.5.2 4.8.2 3 1.8 3 4.9v2.6H0V11h3v9h3.5z"/></svg></a>
+            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><svg width="22" height="18" viewBox="0 0 22 18" fill="currentColor" aria-hidden="true"><path d="M22 2.1a9.2 9.2 0 0 1-2.6.7A4.5 4.5 0 0 0 21.4.3a9 9 0 0 1-2.9 1.1A4.5 4.5 0 0 0 10.8 5.5 12.8 12.8 0 0 1 1.5.8a4.5 4.5 0 0 0 1.4 6A4.4 4.4 0 0 1 .9 6.2v.1a4.5 4.5 0 0 0 3.6 4.4 4.5 4.5 0 0 1-2 .1 4.5 4.5 0 0 0 4.2 3.1A9 9 0 0 1 0 15.8 12.8 12.8 0 0 0 6.9 18c8.3 0 12.8-6.9 12.8-12.8v-.6A9.1 9.1 0 0 0 22 2.1z"/></svg></a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1.5" y="1.5" width="19" height="19" rx="5.5"/><circle cx="11" cy="11" r="4.2"/><circle cx="16.4" cy="5.6" r="1" fill="currentColor" stroke="none"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Contact Form Section -->
+    <section class="fl-container pt-5 mt-lg-4" aria-labelledby="contactHeading">
+      <div class="row align-items-start g-4 g-lg-5">
+        <div class="col-lg-4 order-2 order-lg-1 mt-lg-5 pt-lg-5">
+          <div class="fl-contact-chef-wrap">
+            <div class="fl-contact-chef-card">
+              <img src="assets/images/contact-chef.png" alt="Friendly Foodieland chef smiling">
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-8 order-1 order-lg-2">
+          <h1 id="contactHeading" class="fl-heading-xl mb-5">Contact us</h1>
+
+          <div id="contactSuccessAlert" class="alert alert-success rounded-4 d-none mb-4" role="alert"></div>
+
+          <form id="contactForm" class="needs-validation" novalidate>
+            <div class="row g-4">
+              <div class="col-md-6">
+                <label class="form-label fl-form-label" for="contactName">Name</label>
+                <input type="text" class="form-control fl-form-control" id="contactName" placeholder="Enter your name..." required>
+                <div class="invalid-feedback">Please enter your name.</div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label fl-form-label" for="contactEmail">Email Address</label>
+                <input type="email" class="form-control fl-form-control" id="contactEmail" placeholder="Your email address..." required>
+                <div class="invalid-feedback">Please provide a valid email address.</div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label fl-form-label" for="contactSubject">Subject</label>
+                <input type="text" class="form-control fl-form-control" id="contactSubject" placeholder="Enter subject..." required>
+                <div class="invalid-feedback">Please enter a subject.</div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label fl-form-label" for="contactEnquiry">Enquiry Type</label>
+                <select class="form-select fl-form-select" id="contactEnquiry" required>
+                  <option value="Advertising" selected>Advertising</option>
+                  <option value="Recipe Collaboration">Recipe Collaboration</option>
+                  <option value="General Enquiry">General Enquiry</option>
+                  <option value="Feedback">Feedback</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label class="form-label fl-form-label" for="contactMessage">Messages</label>
+                <textarea class="form-control fl-form-control" id="contactMessage" placeholder="Enter your messages..." required></textarea>
+                <div class="invalid-feedback">Please write your message.</div>
+              </div>
+              <div class="col-12 pt-2">
+                <button type="submit" class="fl-btn-dark" style="min-width: 180px; height: 64px;">Submit</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Subscribe Card -->
+    <section class="fl-container fl-section-gap fl-subscribe-section" aria-labelledby="subscribeHeading">
+      <div class="fl-subscribe-card">
+        <img class="fl-sub-deco-left" src="assets/images/subscribe-veggies-left.png" alt="" aria-hidden="true">
+        <img class="fl-sub-deco-leaf" src="assets/images/subscribe-rucola.png" alt="" aria-hidden="true">
+        <img class="fl-sub-deco-right" src="assets/images/subscribe-plate-right.png" alt="" aria-hidden="true">
+        <div class="fl-subscribe-inner">
+          <h2 id="subscribeHeading" class="fl-heading-lg mb-4">Deliciousness to your inbox</h2>
+          <p class="fl-lead">Get our newest weekly recipes, seasonal ingredient guides, and simple kitchen tips delivered straight to your email.</p>
+          <form class="fl-subscribe-form" novalidate>
+            <label for="newsletterEmailContact" class="visually-hidden">Email address</label>
+            <input id="newsletterEmailContact" type="email" placeholder="Your email address..." required>
+            <button type="submit" class="fl-btn-dark">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recommended Recipes -->
+    <section class="fl-container fl-section-gap" aria-labelledby="checkRecipesHeading">
+      <h2 id="checkRecipesHeading" class="fl-heading-md text-center mb-5">Check out the delicious recipe</h2>
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+        <div class="col">
+          <article class="fl-mini-card">
+            <div class="fl-mini-thumb">
+              <a href="recipe-details.html"><img src="assets/images/more-fruit-salad.jpg" alt="Mixed Tropical Fruit Salad"></a>
+              <button class="fl-heart-btn is-liked" type="button" data-recipe-id="more-fruit" aria-pressed="true" aria-label="Save Mixed Tropical Fruit Salad"><svg width="20" height="18" viewBox="0 0 24 22" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5A5.5 5.5 0 0 1 7.5 3c1.74 0 3.41.81 4.5 2.09A6 6 0 0 1 16.5 3 5.5 5.5 0 0 1 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button>
+            </div>
+            <h3 class="fl-mini-title"><a href="recipe-details.html">Mixed Tropical Fruit Salad with Superfood Boosts</a></h3>
+            <div class="fl-mini-meta">
+              <span class="fl-meta-item"><svg class="fl-meta-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 1h6v2H9V1zm3 4a9 9 0 1 0 9 9 9 9 0 0 0-9-9zm1 10h-2V8h2v7z"/></svg>30 Minutes</span>
+              <span class="fl-meta-item"><svg class="fl-meta-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 2v9a3 3 0 0 0 2 2.83V22h2v-8.17A3 3 0 0 0 13 11V2h-2v6H9V2H7zm9 0c-2 0-3 2.5-3 6v5h3v9h2V2h-2z"/></svg>Healthy</span>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="fl-mini-card">
+            <div class="fl-mini-thumb">
+              <a href="recipe-details.html"><img src="assets/images/more-wagyu-cheeseburger.jpg" alt="Big and Juicy Wagyu Beef Cheeseburger"></a>
+              <button class="fl-heart-btn" type="button" data-recipe-id="more-wagyu" aria-pressed="false" aria-label="Save Wagyu Beef Cheeseburger"><svg width="20" height="18" viewBox="0 0 24 22" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5A5.5 5.5 0 0 1 7.5 3c1.74 0 3.41.81 4.5 2.09A6 6 0 0 1 16.5 3 5.5 5.5 0 0 1 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button>
+            </div>
+            <h3 class="fl-mini-title"><a href="recipe-details.html">Big and Juicy Wagyu Beef Cheeseburger</a></h3>
+            <div class="fl-mini-meta">
+              <span class="fl-meta-item"><svg class="fl-meta-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 1h6v2H9V1zm3 4a9 9 0 1 0 9 9 9 9 0 0 0-9-9zm1 10h-2V8h2v7z"/></svg>30 Minutes</span>
+              <span class="fl-meta-item"><svg class="fl-meta-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 2v9a3 3 0 0 0 2 2.83V22h2v-8.17A3 3 0 0 0 13 11V2h-2v6H9V2H7zm9 0c-2 0-3 2.5-3 6v5h3v9h2V2h-2z"/></svg>Western</span>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="fl-mini-card">
+            <div class="fl-mini-thumb">
+              <a href="recipe-details.html"><img src="assets/images/more-japanese-fried-rice.jpg" alt="Healthy Japanese Fried Rice with Asparagus"></a>
+              <button class="fl-heart-btn is-liked" type="button" data-recipe-id="more-fried-rice" aria-pressed="true" aria-label="Save Healthy Japanese Fried Rice"><svg width="20" height="18" viewBox="0 0 24 22" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5A5.5 5.5 0 0 1 7.5 3c1.74 0 3.41.81 4.5 2.09A6 6 0 0 1 16.5 3 5.5 5.5 0 0 1 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button>
+            </div>
+            <h3 class="fl-mini-title"><a href="recipe-details.html">Healthy Japanese Fried Rice with Asparagus</a></h3>
+            <div class="fl-mini-meta">
+              <span class="fl-meta-item"><svg class="fl-meta-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 1h6v2H9V1zm3 4a9 9 0 1 0 9 9 9 9 0 0 0-9-9zm1 10h-2V8h2v7z"/></svg>30 Minutes</span>
+              <span class="fl-meta-item"><svg class="fl-meta-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 2v9a3 3 0 0 0 2 2.83V22h2v-8.17A3 3 0 0 0 13 11V2h-2v6H9V2H7zm9 0c-2 0-3 2.5-3 6v5h3v9h2V2h-2z"/></svg>Healthy</span>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="fl-mini-card">
+            <div class="fl-mini-thumb">
+              <a href="recipe-details.html"><img src="assets/images/more-cauliflower-taco.jpg" alt="Cauliflower Walnut Vegetarian Taco Meat"></a>
+              <button class="fl-heart-btn" type="button" data-recipe-id="more-taco" aria-pressed="false" aria-label="Save Cauliflower Walnut Taco Meat"><svg width="20" height="18" viewBox="0 0 24 22" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5A5.5 5.5 0 0 1 7.5 3c1.74 0 3.41.81 4.5 2.09A6 6 0 0 1 16.5 3 5.5 5.5 0 0 1 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button>
+            </div>
+            <h3 class="fl-mini-title"><a href="recipe-details.html">Cauliflower Walnut Vegetarian Taco Meat</a></h3>
+            <div class="fl-mini-meta">
+              <span class="fl-meta-item"><svg class="fl-meta-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 1h6v2H9V1zm3 4a9 9 0 1 0 9 9 9 9 0 0 0-9-9zm1 10h-2V8h2v7z"/></svg>30 Minutes</span>
+              <span class="fl-meta-item"><svg class="fl-meta-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 2v9a3 3 0 0 0 2 2.83V22h2v-8.17A3 3 0 0 0 13 11V2h-2v6H9V2H7zm9 0c-2 0-3 2.5-3 6v5h3v9h2V2h-2z"/></svg>Eastern</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="fl-footer">
+    <div class="fl-container">
+      <div class="fl-footer-top d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
+        <div>
+          <a class="fl-brand mb-3" href="index.html">Foodieland<span class="fl-dot">.</span></a>
+          <p class="fl-lead mb-0" style="max-width: 400px;">Simple recipes, fresh ingredients, and joyful cooking made for every home kitchen.</p>
+        </div>
+        <nav class="fl-footer-links" aria-label="Footer Navigation">
+          <a href="recipe-details.html">Recipes</a>
+          <a href="blog.html">Blog</a>
+          <a href="contact.html">Contact</a>
+          <a href="index.html#about">About us</a>
+        </nav>
+      </div>
+      <div class="fl-footer-bottom row align-items-center gy-3">
+        <div class="col-md-4 d-none d-md-block"></div>
+        <div class="col-md-4 text-center">
+          <p class="fl-copyright mb-0">© 2026 Foodieland. Design by <span class="fl-credit">Flowbase</span></p>
+        </div>
+        <div class="col-md-4 d-flex justify-content-center justify-content-md-end">
+          <div class="fl-social">
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg width="10" height="20" viewBox="0 0 10 20" fill="currentColor" aria-hidden="true"><path d="M6.5 20v-9h3l.5-3.5H6.5V5.3c0-1 .3-1.7 1.8-1.7h1.9V.4C9.9.3 8.8.2 7.5.2 4.8.2 3 1.8 3 4.9v2.6H0V11h3v9h3.5z"/></svg></a>
+            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><svg width="22" height="18" viewBox="0 0 22 18" fill="currentColor" aria-hidden="true"><path d="M22 2.1a9.2 9.2 0 0 1-2.6.7A4.5 4.5 0 0 0 21.4.3a9 9 0 0 1-2.9 1.1A4.5 4.5 0 0 0 10.8 5.5 12.8 12.8 0 0 1 1.5.8a4.5 4.5 0 0 0 1.4 6A4.4 4.4 0 0 1 .9 6.2v.1a4.5 4.5 0 0 0 3.6 4.4 4.5 4.5 0 0 1-2 .1 4.5 4.5 0 0 0 4.2 3.1A9 9 0 0 1 0 15.8 12.8 12.8 0 0 0 6.9 18c8.3 0 12.8-6.9 12.8-12.8v-.6A9.1 9.1 0 0 0 22 2.1z"/></svg></a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1.5" y="1.5" width="19" height="19" rx="5.5"/><circle cx="11" cy="11" r="4.2"/><circle cx="16.4" cy="5.6" r="1" fill="currentColor" stroke="none"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

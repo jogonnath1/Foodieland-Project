@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23000'/%3E%3Ctext x='24' y='46' font-family='Georgia,serif' font-size='40' font-style='italic' fill='%23fff'%3EF%3C/text%3E%3Ccircle cx='49' cy='43' r='5' fill='%23ff7426'/%3E%3C/svg%3E">
+  <title>Blog &amp; Article — Foodieland.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Lobster&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="fl-header">
+    <nav class="navbar navbar-expand-lg fl-navbar" aria-label="Primary Navigation">
+      <div class="fl-container w-100 d-flex flex-wrap align-items-center justify-content-between">
+        <a class="fl-brand" href="index.html">Foodieland<span class="fl-dot">.</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav mx-auto fl-nav-links mb-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="recipe-details.html">Recipes</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="blog.html">Blog</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            <li class="nav-item"><a class="nav-link" href="index.html#about">About us</a></li>
+          </ul>
+          <div class="fl-social mt-3 mt-lg-0">
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg width="10" height="20" viewBox="0 0 10 20" fill="currentColor" aria-hidden="true"><path d="M6.5 20v-9h3l.5-3.5H6.5V5.3c0-1 .3-1.7 1.8-1.7h1.9V.4C9.9.3 8.8.2 7.5.2 4.8.2 3 1.8 3 4.9v2.6H0V11h3v9h3.5z"/></svg></a>
+            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><svg width="22" height="18" viewBox="0 0 22 18" fill="currentColor" aria-hidden="true"><path d="M22 2.1a9.2 9.2 0 0 1-2.6.7A4.5 4.5 0 0 0 21.4.3a9 9 0 0 1-2.9 1.1A4.5 4.5 0 0 0 10.8 5.5 12.8 12.8 0 0 1 1.5.8a4.5 4.5 0 0 0 1.4 6A4.4 4.4 0 0 1 .9 6.2v.1a4.5 4.5 0 0 0 3.6 4.4 4.5 4.5 0 0 1-2 .1 4.5 4.5 0 0 0 4.2 3.1A9 9 0 0 1 0 15.8 12.8 12.8 0 0 0 6.9 18c8.3 0 12.8-6.9 12.8-12.8v-.6A9.1 9.1 0 0 0 22 2.1z"/></svg></a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1.5" y="1.5" width="19" height="19" rx="5.5"/><circle cx="11" cy="11" r="4.2"/><circle cx="16.4" cy="5.6" r="1" fill="currentColor" stroke="none"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Header + Search -->
+    <section class="fl-container pt-5 mt-lg-4 text-center">
+      <div class="mx-auto" style="max-width: 840px;">
+        <h1 class="fl-heading-xl mb-4">Blog &amp; Article</h1>
+        <p class="fl-lead">Stories, cooking techniques, chef interviews, and kitchen inspiration from the Foodieland editorial team.</p>
+        <form id="blogSearchForm" class="fl-search-bar" role="search">
+          <label for="blogSearchInput" class="visually-hidden">Search articles</label>
+          <input id="blogSearchInput" type="search" placeholder="Search article, news or recipe...">
+          <button type="submit" class="fl-btn-dark">Search</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Blog List + Sidebar -->
+    <section class="fl-container mt-5 pt-5">
+      <div class="row g-4 g-lg-5">
+        <div class="col-lg-8">
+          <div class="d-flex flex-column gap-4 gap-md-5">
+            <article class="fl-blog-item" data-blog-item>
+              <a class="fl-blog-thumb" href="blog-post.html"><img src="assets/images/more-chicken-ramen.jpg" alt="Crochet Projects for Noodle Lovers"></a>
+              <div>
+                <h2 class="fl-blog-title"><a href="blog-post.html">Crochet Projects for Noodle Lovers</a></h2>
+                <p class="fl-lead mb-4">Warm up cozy evenings with playful ramen-inspired crafts alongside our favorite steaming homemade broth tips.</p>
+                <div class="d-flex align-items-center gap-3 flex-wrap">
+                  <img class="fl-author-avatar fl-author-avatar--sm" src="assets/images/avatar-wade-warren.jpg" alt="Wade Warren">
+                  <span class="fw-bold" style="font-size: 16px; letter-spacing: -0.02em;">Wade Warren</span>
+                  <span class="fl-blog-meta-divider" aria-hidden="true"></span>
+                  <span style="font-size: 14px; font-weight: 500; color: var(--fl-ink-muted); letter-spacing: -0.02em;">12 November 2021</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="fl-blog-item" data-blog-item>
+              <a class="fl-blog-thumb" href="blog-post.html"><img src="assets/images/more-fruit-salad.jpg" alt="10 Vegetarian Recipes To Eat This Month"></a>
+              <div>
+                <h2 class="fl-blog-title"><a href="blog-post.html">10 Vegetarian Recipes To Eat This Month</a></h2>
+                <p class="fl-lead mb-4">Seasonal produce takes center stage in these vibrant plant-forward salads, grain bowls, and roasted sheet-pan dinners.</p>
+                <div class="d-flex align-items-center gap-3 flex-wrap">
+                  <img class="fl-author-avatar fl-author-avatar--sm" src="assets/images/avatar-robert-fox.jpg" alt="Robert Fox">
+                  <span class="fw-bold" style="font-size: 16px; letter-spacing: -0.02em;">Robert Fox</span>
+                  <span class="fl-blog-meta-divider" aria-hidden="true"></span>
+                  <span style="font-size: 14px; font-weight: 500; color: var(--fl-ink-muted); letter-spacing: -0.02em;">12 November 2021</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="fl-blog-item" data-blog-item>
+              <a class="fl-blog-thumb" href="blog-post.html"><img src="assets/images/blog-chef-guide.jpg" alt="Full Guide to Becoming a Professional Chef"></a>
+              <div>
+                <h2 class="fl-blog-title"><a href="blog-post.html">Full Guide to Becoming a Professional Chef</a></h2>
+                <p class="fl-lead mb-4">From building fundamental knife skills to navigating your first busy restaurant service, here is how pros get started.</p>
+                <div class="d-flex align-items-center gap-3 flex-wrap">
+                  <img class="fl-author-avatar fl-author-avatar--sm" src="assets/images/avatar-dianne-russell.jpg" alt="Dianne Russell">
+                  <span class="fw-bold" style="font-size: 16px; letter-spacing: -0.02em;">Dianne Russell</span>
+                  <span class="fl-blog-meta-divider" aria-hidden="true"></span>
+                  <span style="font-size: 14px; font-weight: 500; color: var(--fl-ink-muted); letter-spacing: -0.02em;">12 November 2021</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="fl-blog-item" data-blog-item>
+              <a class="fl-blog-thumb" href="blog-post.html"><img src="assets/images/blog-vegetarian-lasagna.jpg" alt="Simple &amp; Delicious Vegetarian Lasagna"></a>
+              <div>
+                <h2 class="fl-blog-title"><a href="blog-post.html">Simple &amp; Delicious Vegetarian Lasagna</a></h2>
+                <p class="fl-lead mb-4">Layers of silky herb ricotta, roasted vegetables, and slow-simmered marinara bake into a bubbling golden family favorite.</p>
+                <div class="d-flex align-items-center gap-3 flex-wrap">
+                  <img class="fl-author-avatar fl-author-avatar--sm" src="assets/images/avatar-leslie-alexander.jpg" alt="Leslie Alexander">
+                  <span class="fw-bold" style="font-size: 16px; letter-spacing: -0.02em;">Leslie Alexander</span>
+                  <span class="fl-blog-meta-divider" aria-hidden="true"></span>
+                  <span style="font-size: 14px; font-weight: 500; color: var(--fl-ink-muted); letter-spacing: -0.02em;">12 November 2021</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="fl-blog-item" data-blog-item>
+              <a class="fl-blog-thumb" href="blog-post.html"><img src="assets/images/blog-plantain-stew.jpg" alt="Plantain and Pinto Stew with Aji Verde"></a>
+              <div>
+                <h2 class="fl-blog-title"><a href="blog-post.html">Plantain and Pinto Stew with Aji Verde</a></h2>
+                <p class="fl-lead mb-4">Sweet caramelized plantains simmer with hearty pinto beans and bright cilantro-lime sauce for a comforting one-pot dinner.</p>
+                <div class="d-flex align-items-center gap-3 flex-wrap">
+                  <img class="fl-author-avatar fl-author-avatar--sm" src="assets/images/avatar-courtney-henry.jpg" alt="Courtney Henry">
+                  <span class="fw-bold" style="font-size: 16px; letter-spacing: -0.02em;">Courtney Henry</span>
+                  <span class="fl-blog-meta-divider" aria-hidden="true"></span>
+                  <span style="font-size: 14px; font-weight: 500; color: var(--fl-ink-muted); letter-spacing: -0.02em;">12 November 2021</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="fl-blog-item" data-blog-item>
+              <a class="fl-blog-thumb" href="blog-post.html"><img src="assets/images/blog-hiring-assistant.jpg" alt="We’re Hiring a Communications Assistant!"></a>
+              <div>
+                <h2 class="fl-blog-title"><a href="blog-post.html">We’re Hiring a Communications Assistant!</a></h2>
+                <p class="fl-lead mb-4">Passionate about food storytelling and community engagement? Join our remote editorial crew and help share great recipes.</p>
+                <div class="d-flex align-items-center gap-3 flex-wrap">
+                  <img class="fl-author-avatar fl-author-avatar--sm" src="assets/images/avatar-albert-flores.jpg" alt="Albert Flores">
+                  <span class="fw-bold" style="font-size: 16px; letter-spacing: -0.02em;">Albert Flores</span>
+                  <span class="fl-blog-meta-divider" aria-hidden="true"></span>
+                  <span style="font-size: 14px; font-weight: 500; color: var(--fl-ink-muted); letter-spacing: -0.02em;">12 November 2021</span>
+                </div>
+              </div>
+            </article>
+
+            <div id="blogEmptyState" class="d-none text-center py-5 rounded-4" style="background: var(--fl-sky);">
+              <p class="fw-semibold mb-1">No matching articles found.</p>
+              <p class="fl-lead">Try searching another keyword such as “Chef”, “Vegetarian”, or “Lasagna”.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sidebar -->
+        <aside class="col-lg-4">
+          <h2 class="fl-heading-sm mb-4">Tasty Recipes</h2>
+          <div class="d-flex flex-column gap-4 mb-5">
+            <a class="fl-sidebar-recipe" href="recipe-details.html">
+              <div class="fl-sidebar-thumb"><img src="assets/images/recipe-chicken-meatballs.jpg" alt="Chicken Meatballs with Cream Cheese"></div>
+              <div>
+                <div class="fl-sidebar-title">Chicken Meatballs with Cream Cheese</div>
+                <div class="fl-sidebar-author">By Andreas Paula</div>
+              </div>
+            </a>
+            <a class="fl-sidebar-recipe" href="recipe-details.html">
+              <div class="fl-sidebar-thumb"><img src="assets/images/recipe-creamy-chicken-pasta.jpg" alt="Traditional Bolognaise Ragu"></div>
+              <div>
+                <div class="fl-sidebar-title">Traditional Bolognaise Ragu</div>
+                <div class="fl-sidebar-author">By Andreas Paula</div>
+              </div>
+            </a>
+            <a class="fl-sidebar-recipe" href="recipe-details.html">
+              <div class="fl-sidebar-thumb"><img src="assets/images/recipe-pork-dumplings.jpg" alt="Pork and Chive Chinese Dumplings"></div>
+              <div>
+                <div class="fl-sidebar-title">Pork and Chive Chinese Dumplings</div>
+                <div class="fl-sidebar-author">By Andreas Paula</div>
+              </div>
+            </a>
+          </div>
+
+          <div class="fl-ad-card mt-4" style="height: auto;">
+            <h3 class="fl-ad-title">Don’t forget to eat<br>healthy food</h3>
+            <img class="fl-ad-img" src="assets/images/ad-healthy-food-bowl.png" alt="Fresh healthy salad bowl">
+            <a class="fl-ad-link" href="index.html">www.foodieland.com</a>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Pagination -->
+      <nav class="fl-pagination mt-5 pt-4" aria-label="Blog pagination" data-pagination>
+        <button type="button" class="fl-page-btn is-active" data-page="1" aria-current="page">1</button>
+        <button type="button" class="fl-page-btn" data-page="2">2</button>
+        <button type="button" class="fl-page-btn" data-page="3">3</button>
+        <button type="button" class="fl-page-btn" data-page="4">4</button>
+        <button type="button" class="fl-page-btn" data-page="5">5</button>
+        <span class="fl-page-btn" aria-hidden="true" style="cursor: default;">...</span>
+        <button type="button" class="fl-page-btn" data-page-next aria-label="Next page">
+          <svg width="8" height="14" viewBox="0 0 8 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 1l6 6-6 6"/></svg>
+        </button>
+      </nav>
+    </section>
+
+    <!-- Newsletter Subscribe Card -->
+    <section class="fl-container fl-section-gap fl-subscribe-section" aria-labelledby="subscribeHeading">
+      <div class="fl-subscribe-card">
+        <img class="fl-sub-deco-left" src="assets/images/subscribe-veggies-left.png" alt="" aria-hidden="true">
+        <img class="fl-sub-deco-leaf" src="assets/images/subscribe-rucola.png" alt="" aria-hidden="true">
+        <img class="fl-sub-deco-right" src="assets/images/subscribe-plate-right.png" alt="" aria-hidden="true">
+        <div class="fl-subscribe-inner">
+          <h2 id="subscribeHeading" class="fl-heading-lg mb-4">Deliciousness to your inbox</h2>
+          <p class="fl-lead">Get our newest weekly recipes, seasonal ingredient guides, and simple kitchen tips delivered straight to your email.</p>
+          <form class="fl-subscribe-form" novalidate>
+            <label for="newsletterEmailBlog" class="visually-hidden">Email address</label>
+            <input id="newsletterEmailBlog" type="email" placeholder="Your email address..." required>
+            <button type="submit" class="fl-btn-dark">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="fl-footer">
+    <div class="fl-container">
+      <div class="fl-footer-top d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
+        <div>
+          <a class="fl-brand mb-3" href="index.html">Foodieland<span class="fl-dot">.</span></a>
+          <p class="fl-lead mb-0" style="max-width: 400px;">Simple recipes, fresh ingredients, and joyful cooking made for every home kitchen.</p>
+        </div>
+        <nav class="fl-footer-links" aria-label="Footer Navigation">
+          <a href="recipe-details.html">Recipes</a>
+          <a href="blog.html">Blog</a>
+          <a href="contact.html">Contact</a>
+          <a href="index.html#about">About us</a>
+        </nav>
+      </div>
+      <div class="fl-footer-bottom row align-items-center gy-3">
+        <div class="col-md-4 d-none d-md-block"></div>
+        <div class="col-md-4 text-center">
+          <p class="fl-copyright mb-0">© 2026 Foodieland. Design by <span class="fl-credit">Flowbase</span></p>
+        </div>
+        <div class="col-md-4 d-flex justify-content-center justify-content-md-end">
+          <div class="fl-social">
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg width="10" height="20" viewBox="0 0 10 20" fill="currentColor" aria-hidden="true"><path d="M6.5 20v-9h3l.5-3.5H6.5V5.3c0-1 .3-1.7 1.8-1.7h1.9V.4C9.9.3 8.8.2 7.5.2 4.8.2 3 1.8 3 4.9v2.6H0V11h3v9h3.5z"/></svg></a>
+            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><svg width="22" height="18" viewBox="0 0 22 18" fill="currentColor" aria-hidden="true"><path d="M22 2.1a9.2 9.2 0 0 1-2.6.7A4.5 4.5 0 0 0 21.4.3a9 9 0 0 1-2.9 1.1A4.5 4.5 0 0 0 10.8 5.5 12.8 12.8 0 0 1 1.5.8a4.5 4.5 0 0 0 1.4 6A4.4 4.4 0 0 1 .9 6.2v.1a4.5 4.5 0 0 0 3.6 4.4 4.5 4.5 0 0 1-2 .1 4.5 4.5 0 0 0 4.2 3.1A9 9 0 0 1 0 15.8 12.8 12.8 0 0 0 6.9 18c8.3 0 12.8-6.9 12.8-12.8v-.6A9.1 9.1 0 0 0 22 2.1z"/></svg></a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1.5" y="1.5" width="19" height="19" rx="5.5"/><circle cx="11" cy="11" r="4.2"/><circle cx="16.4" cy="5.6" r="1" fill="currentColor" stroke="none"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
